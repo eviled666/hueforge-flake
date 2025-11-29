@@ -15,7 +15,7 @@
     appimagePath = builtins.getEnv "HUEFORGE_APPIMAGE";
 
     src =
-      if appimagePath == "./HueForge_Linux_v0.9.2.3.AppImage" then
+      if appimagePath == "~/hueforge/HueForge_Linux_v0.9.2.3.AppImage" then
         throw ''
           HUEFORGE_APPIMAGE is not set.
 
