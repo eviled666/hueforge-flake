@@ -1,0 +1,15 @@
+result
+result-*
+
+.DS_Store
+.idea/
+.vscode/
+*.swp
+ehthumbs.db
+Thumbs.db
+
+*.log
+*.tmp
+temp/
+
+*.AppImage
